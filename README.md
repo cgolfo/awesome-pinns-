@@ -6,6 +6,10 @@ Physics-informed neural networks (PINNs) embed governing physical laws directly 
 
 ---
 
+https://cgolfo.github.io/pinns-docusaurus/
+
+---
+
 ## Section 1: Foundational and survey papers
 
 ### 1.1 The canonical PINN framework
